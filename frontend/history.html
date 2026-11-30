@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PriceWise | Price History & Alerts</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="welcome-header">
+        <h2>PriceWise<span>.</span></h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="compare.html">Compare</a>
+            <a href="history.html">History & Alerts</a>
+        </nav>
+    </header>
+
+    <main class="products-page">
+
+        <h1>Price History & Alerts</h1>
+        <p>Track product prices and set your target price.</p>
+
+        <section class="comparison-section">
+
+            <h2>Product Price History</h2>
+
+            <label for="historyProduct">Select Product:</label>
+
+            <select id="historyProduct">
+                <option value="">Loading products...</option>
+            </select>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date & Time</th>
+                        <th>Store Name</th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+
+                <tbody id="history-list">
+                </tbody>
+            </table>
+
+        </section>
+
+        <section class="comparison-section">
+
+            <h2>Set Price Alert 🔔</h2>
+            <p>Get notified when the product price reaches your target.</p>
+
+            <div class="alert-form">
+
+                <label>Product Name</label>
+<select id="alertProduct">
+    <option value="">Select Product</option>
+</select>
+
+                <label>Target Price (₹)</label>
+                <input type="range" id="targetPrice"
+       min="100" max="50000" step="100" value="10000">
+
+<p>Selected Target Price: ₹<span id="targetPriceValue">10,000</span></p>
+
+                <button class="get-started" id="setAlert">Set Alert</button>
+
+            </div>
+
+        </section>
+<section class="comparison-section">
+    <h2>Triggered Price Alerts 🔔</h2>
+
+    <div id="alert-list">
+        <p>Loading alerts...</p>
+    </div>
+</section>
+    </main>
+
+    <footer>
+        <p>© 2026 PriceWise. All Rights Reserved.</p>
+    </footer>
+<script src="history.js"></script>
+</body>
+</html>
